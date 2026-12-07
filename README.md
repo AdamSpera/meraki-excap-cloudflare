@@ -2,7 +2,7 @@
 
 A Meraki click-through splash page that you set up in one file and host for free on Cloudflare Workers.
 
-For a working example with a logo and a background image, see [meraki-excap-cloudflare-example](https://github.com/AdamSpera/meraki-excap-cloudflare-example).
+For a working example with a logo and a background image, see the [live site](https://meraki-excap-cloudflare-example.adamspera.workers.dev/) and the [repo behind it](https://github.com/AdamSpera/meraki-excap-cloudflare-example).
 
 ## Deploy with an Agent
 
