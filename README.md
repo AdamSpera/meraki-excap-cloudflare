@@ -1,8 +1,10 @@
-# Meraki Excap Cloudflare
+# Meraki Captive Portal with Cloudflare
 
 A Meraki click-through splash page that you set up in one file and host for free on Cloudflare Workers.
 
 For a working example with a logo and a background image, see the [live site](https://meraki-excap-cloudflare-example.adamspera.workers.dev/) and the [repo behind it](https://github.com/AdamSpera/meraki-excap-cloudflare-example).
+
+[![published](https://static.production.devnetcloud.com/codeexchange/assets/images/devnet-published.svg)](https://developer.cisco.com/codeexchange/github/repo/AdamSpera/meraki-excap-cloudflare)
 
 ## Deploy with an Agent
 
