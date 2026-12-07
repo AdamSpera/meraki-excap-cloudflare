@@ -1,0 +1,191 @@
+<!doctype html>
+<!-- uses config.yaml: delete this line to deactivate building -->
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{title}} · {{name}}</title>
+    <style>
+        {{vars}}
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            min-height: 100dvh;
+            /* The larger bottom padding sits the card a little above center. */
+            padding: 24px 16px 8vh;
+            display: flex;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            font-size: 16px;
+            line-height: 1.5;
+            color: #111827;
+            background: #f3f4f6;
+            -webkit-text-size-adjust: 100%
+        }
+
+        h1,
+        p {
+            margin: 0
+        }
+
+        a {
+            color: var(--link)
+        }
+
+        :focus-visible {
+            outline: 2px solid #111827;
+            outline-offset: 2px
+        }
+
+        /* margin: auto centers the card and still lets a tall card scroll from its top. */
+        .page {
+            width: 100%;
+            max-width: 420px;
+            margin: auto;
+            padding: 40px 28px 24px;
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, .06)
+        }
+
+        .logo {
+            display: block;
+            max-width: 220px;
+            max-height: 56px;
+            width: auto;
+            height: auto;
+            margin-bottom: 28px
+        }
+
+        h1 {
+            font-size: 30px;
+            line-height: 1.2;
+            font-weight: 600
+        }
+
+        .name {
+            margin-top: 8px;
+            color: #4b5563
+        }
+
+        form {
+            margin-top: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 6px
+        }
+
+        .field label {
+            font-size: 14px;
+            font-weight: 500
+        }
+
+        input[type=email] {
+            height: 48px;
+            padding: 0 14px;
+            font: inherit;
+            border: 1px solid #9ca3af;
+            border-radius: 6px;
+            background: #fff;
+            color: #111827
+        }
+
+        .check {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            font-size: 14px
+        }
+
+        .check input {
+            width: 20px;
+            height: 20px;
+            margin: 1px 0 0;
+            flex: none;
+            accent-color: var(--color)
+        }
+
+        button {
+            height: 52px;
+            border: 0;
+            border-radius: 6px;
+            font: inherit;
+            font-weight: 600;
+            cursor: pointer;
+            background: var(--color);
+            color: var(--on-color)
+        }
+
+        button:hover {
+            background: color-mix(in srgb, var(--color) 85%, #000)
+        }
+
+        .notice {
+            padding: 12px 14px;
+            border-radius: 6px;
+            background: #fef2f2;
+            color: #991b1b;
+            font-size: 14px
+        }
+
+        .notice[hidden] {
+            display: none
+        }
+
+        footer {
+            margin-top: 32px
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            font-size: 14px
+        }
+
+        .has-bg {
+            background: #e5e7eb var(--background) center/cover
+        }
+
+        .has-bg .page {
+            border-color: transparent
+        }
+    </style>
+</head>
+
+<body class="{{body_class}}">
+    <main class="page">
+        {{#logo}}<img class="logo" src="{{logo}}" alt="">{{/logo}}
+        <h1>{{title}}</h1>
+        <p class="name">{{name}}</p>
+        <form>
+            <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <label class="check"><input type="checkbox" required><span>I agree to the <a href="{{terms}}">terms of use</a></span></label>
+            <p class="notice" role="alert" hidden></p>
+            <button type="submit">Connect</button>
+        </form>
+        <footer>
+            <nav><a href="{{terms}}">Terms of use</a><a href="{{privacy}}">Privacy</a></nav>
+        </footer>
+    </main>
+    <script src="meraki.js" defer></script>
+</body>
+
+</html>

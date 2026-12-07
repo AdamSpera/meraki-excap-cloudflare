@@ -1,0 +1,16 @@
+# config.yaml
+#
+# Edit this file, commit, and the portal redeploys.
+# To write your own page, edit src/index.html and delete its "uses config.yaml" line.
+# This file is then ignored.
+#
+# Anything loaded from another site (a logo, background, or link URL) must be
+# in your Meraki walled garden, or guests can't open it before they connect.
+
+name: Your Organization
+title: Guest Wi-Fi
+logo:                        # optional: a URL, or a path from the project root like public/logo.png
+color: "#1d4ed8"             # buttons, links, and the checkbox
+background:                  # optional: a URL, or a path from the project root like public/background.jpg
+terms: public/terms.html     # a URL, or a path from the project root
+privacy: public/privacy.html # a URL, or a path from the project root

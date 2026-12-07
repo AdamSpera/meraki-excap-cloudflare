@@ -1,0 +1,6 @@
+{
+  "name": "guest-wifi",
+  "compatibility_date": "2026-12-06",
+  "build": { "command": "node src/build/build.js" },
+  "assets": { "directory": "./dist" }
+}
